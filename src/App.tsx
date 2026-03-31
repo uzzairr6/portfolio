@@ -7,7 +7,7 @@ const profile = {
   email: 'bhatuxair111@gmail.com',
   github: 'https://github.com/uzzairr6',
   linkedin: 'https://linkedin.com/in/bhat-uzair-56444723a/',
-  resumeHref: '/uzair-shabir-resume.pdf',
+  resumeHref: '/uzair shabir resume (2).pdf',
 }
 
 const navLinks = [
